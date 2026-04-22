@@ -1,0 +1,131 @@
+/* Booking History Page Styles */
+.booking-history-page {
+  width: 100%;
+}
+
+.bookings-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
+  gap: 2rem;
+  padding: 2rem 20px;
+}
+
+.booking-card {
+  background: white;
+  border-radius: 1rem;
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.booking-card:hover {
+  box-shadow: var(--shadow-lg);
+}
+
+.booking-header {
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+  color: white;
+  padding: 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.booking-header h3 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.badge {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  border-radius: 1rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.badge-pending {
+  background-color: var(--warning-color);
+  color: white;
+}
+
+.badge-confirmed {
+  background-color: var(--success-color);
+  color: white;
+}
+
+.badge-in-progress {
+  background-color: var(--primary-color);
+  color: white;
+}
+
+.badge-completed {
+  background-color: var(--success-color);
+  color: white;
+}
+
+.badge-cancelled {
+  background-color: var(--danger-color);
+  color: white;
+}
+
+.booking-body {
+  padding: 1.5rem;
+}
+
+.booking-detail {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.75rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.booking-detail:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+}
+
+.booking-detail .label {
+  font-weight: 600;
+  color: var(--text-light);
+}
+
+.booking-detail .value {
+  color: var(--text-dark);
+  font-weight: 500;
+}
+
+.booking-detail .price {
+  color: var(--primary-color);
+  font-weight: 700;
+}
+
+.booking-actions {
+  display: flex;
+  gap: 0.5rem;
+  padding: 0 1.5rem 1.5rem 1.5rem;
+}
+
+.booking-actions .btn {
+  flex: 1;
+  margin: 0;
+  padding: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.no-bookings {
+  text-align: center;
+  padding: 3rem 20px;
+}
+
+.no-bookings p {
+  color: var(--text-light);
+  margin-bottom: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .bookings-list {
+    grid-template-columns: 1fr;
+  }
+}
